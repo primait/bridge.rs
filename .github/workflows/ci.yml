@@ -21,7 +21,7 @@ jobs:
       - run: rustup default 1.94.1
       - run: rustup component add clippy rustfmt
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # ratchet:Swatinem/rust-cache@v2
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # v2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # v2.91.1
         with:
           tool: cargo-make
       - run: cargo make fmt-check
@@ -47,7 +47,7 @@ jobs:
       - uses: actions/checkout@v7
       - run: rustup default 1.94.1
       - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # ratchet:Swatinem/rust-cache@v2
-      - uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6 # 2.90.16
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # 2.91.1
         with:
           tool: cargo-make
       - run: cargo make test
