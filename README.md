@@ -1,8 +1,11 @@
-> **This library has moved.** Development continues at
-> [primait/prima-bridge-rs](https://github.com/primait/prima-bridge-rs), and
-> new releases are published to Prima's `developer-platform-crates`
-> Artifactory registry. Please migrate from the crates.io `prima_bridge`
-> package. See the [migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489).
+# ⚠️ This library has moved
+
+**Development continues at [primait/prima-bridge-rs](https://github.com/primait/prima-bridge-rs).**
+New releases are published to Prima's internal `developer-platform-crates`
+Artifactory registry. Please migrate from the crates.io `prima_bridge` package.
+
+**[Follow the migration instructions](#migrating-to-artifactory)** |
+[Migration announcement](https://prima.slack.com/archives/C010MP6FATE/p1796902356594489)
 
 [![Build Status](https://github.com/primait/bridge.rs/actions/workflows/ci.yml/badge.svg)](https://github.com/primait/bridge.rs)
 
